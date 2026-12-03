@@ -65,8 +65,6 @@ FreshBite/
 │   ├── fruit-salad.jpg
 │   └── fried-rice.jpg
 │
-├── screenshots/
-│
 └── README.md
 
 
